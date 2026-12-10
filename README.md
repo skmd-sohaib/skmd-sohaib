@@ -1,164 +1,49 @@
-# Sk Md Sohaib
+# 👋 Hey, I'm Sk Md Sohaib
 
 <div align="center">
 
-### Independent Developer • Product Builder • Vibe Coder
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=SK%20MD%20SOHAIB&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-**Turning ideas into digital products that solve real-world problems.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Independent+Developer;Vibe+Coder+%7C+Product+Builder;Building+Ideas+Into+Real+Products;Exploring+AI+%26+Modern+Technology" />
 
-I build applications, developer tools, web platforms, and AI-powered experiments with a focus on practical usability, clean experiences, and continuous innovation.
+**Building digital products. Experimenting with AI. Creating solutions.**
 
-[Portfolio](https://coolbrainstudio.github.io/) · [Explore My Projects](#-featured-projects) · [Let's Collaborate](#-open-to-opportunities)
+[🌐 Portfolio](https://coolbrainstudio.github.io/) • [💻 GitHub](https://github.com/)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+### 🚀 Featured Projects
 
-I'm **Sk Md Sohaib**, an independent developer and product builder passionate about transforming ideas into functional digital products.
+- 🔎 [**API Finder**](https://theapifinder.vercel.app/) — API discovery for developers.
+- 🎨 [**SOLO Animator**](https://soloanimator.vercel.app/animators) — Connecting the animation community.
+- 📱 [**QRGenZ**](https://theqrgenz.vercel.app/) — Simple QR generation.
+- 💻 [**CodeOrbit**](https://thecodeorbit.vercel.app/) — Mobile coding experience.
 
-I enjoy working at the intersection of technology, creativity, and problem-solving. My approach combines AI-assisted development, rapid prototyping, experimentation, and hands-on product building.
+### ⚡ What I Do
 
-Rather than just exploring technologies, I focus on using them to build things people can actually use.
+`Product Development` `Web Development` `AI-Assisted Development` `Prototyping` `UI/UX`
 
-- 🚀 Building independent digital products and web applications.
-- 💡 Exploring AI-assisted development and modern software workflows.
-- 🛠️ Turning ideas and concepts into functional prototypes and products.
-- 🌐 Interested in startups, developer ecosystems, and product innovation.
-- 📚 Continuously learning through practical development.
-- 🤝 Open to meaningful collaborations and real-world opportunities.
-
-**My philosophy:** Build something useful. Learn by doing. Improve through iteration. Ship real products.
-
----
-
-## 🚀 Featured Projects
-
-A selection of products and platforms I'm building and experimenting with.
-
-### 01. API Finder
-**Discover APIs and explore developer resources.**
-
-A project focused on making API discovery easier for developers.
-
-🔗 [Visit API Finder](https://theapifinder.vercel.app/)
-
-### 02. SOLO Animator
-**A platform for the animation community.**
-
-An independent project focused on connecting animators and building opportunities within the animation ecosystem.
-
-🔗 [Explore SOLO Animator](https://soloanimator.vercel.app/animators)
-
-### 03. QRGenZ
-**QR Code Generation Platform**
-
-A web-based project focused on making QR code generation accessible and convenient.
-
-🔗 [Visit QRGenZ](https://theqrgenz.vercel.app/)
-
-### 04. ClassOrbit
-**An Android-focused student productivity project.**
-
-Exploring practical solutions for academic organization and attendance management.
-
-🔗 [Explore ClassOrbit](https://classorbitofficial.vercel.app/)
-
-### 05. CodeOrbit
-**Your code. Your workspace. Anywhere.**
-
-A mobile coding environment concept focused on bringing coding workflows to Android devices.
-
-🔗 [Explore CodeOrbit](https://thecodeorbit.vercel.app/)
-
----
-
-## 🧠 What I Work On
-
-| Area | Focus |
-|---|---|
-| Product Development | Turning concepts into usable products |
-| Web Development | Websites and interactive platforms |
-| AI-Assisted Development | AI tools and development workflows |
-| Mobile Applications | Android-focused product experiments |
-| Developer Tools | Tools that improve developer workflows |
-| UI/UX | Usability and interface experiences |
-| Startup Ecosystem | Product ideas, experimentation and innovation |
-
----
-
-## ⚙️ My Development Approach
-
-I believe modern development is about more than writing code.
-
-My workflow focuses on:
-
-- **Research:** Understanding the problem before building.
-- **Planning:** Defining features and product requirements.
-- **Prototyping:** Quickly validating ideas.
-- **Development:** Building functional applications.
-- **Iteration:** Improving based on testing and feedback.
-- **Deployment:** Making projects accessible to real users.
-
-I use AI-assisted development as a productivity tool while focusing on the actual product, functionality, and user experience.
-
----
-
-## 📈 GitHub Statistics
+### 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
-
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
 
 </div>
 
----
+### 🤝 Open to Opportunities
 
-## 🎯 Current Focus
-
-- Developing and improving independent software products.
-- Exploring AI-powered applications and workflows.
-- Building tools for developers and digital creators.
-- Improving product architecture and user experience.
-- Learning modern technologies through real-world projects.
-
----
-
-## 🤝 Open to Opportunities
-
-I'm interested in connecting with:
-
-- 🚀 Startup founders looking for passionate developers.
-- 💼 Companies interested in independent product builders.
-- 🤝 Developers interested in building products together.
-- 🌍 Open-source contributors and technology communities.
-- 💡 People with interesting ideas worth building.
-
-**Have an idea, project, or opportunity? Let's connect and build something meaningful.**
-
----
-
-## 🌐 Find Me Online
-
-| Platform | Link |
-|---|---|
-| Portfolio | [coolbrainstudio.github.io](https://coolbrainstudio.github.io/) |
-| GitHub | [Explore my repositories](https://github.com/) |
-| SOLO Animator | [soloanimator.vercel.app](https://soloanimator.vercel.app/animators) |
-| API Finder | [theapifinder.vercel.app](https://theapifinder.vercel.app/) |
-
----
+Collaborations • Startup Projects • Freelance • Open Source
 
 <div align="center">
 
-### BUILD • EXPERIMENT • INNOVATE • SHIP
+### 💡 BUILD. EXPERIMENT. INNOVATE. SHIP.
 
-*Independent in thinking. Product-focused in execution.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer"/>
 
 **Created by Sk Md Sohaib**
 
