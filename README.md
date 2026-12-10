@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**skmd-sohaib/skmd-sohaib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hey, I'm Sk Md Sohaib 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Independent Developer | Vibe Coder
+
+Building useful web applications, AI projects & digital products.
+
+[Portfolio](https://coolbrainstudio.github.io/) • [GitHub Projects](https://github.com/)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🚀 Independent developer building real-world projects.
+- 💡 Interested in AI, Web Development & Android Development.
+- 🔨 Building products and experimenting with new technologies.
+- 🌱 Learning by building and shipping projects.
+- 🎯 My goal is to create useful products that solve real problems.
+
+## 🟢 Currently Building
+
+- 🎨 [SoloAnimator](https://soloanimator.vercel.app/animators)
+- 🔎 [API Finder](https://theapifinder.vercel.app/)
+- 🔳 [QRGenZ](https://theqrgenz.vercel.app/)
+
+## 🛠️ Tech Stack
+
+<!-- Add your actual technologies here -->
+
+## 🌐 Connect With Me
+
+- Portfolio: https://coolbrainstudio.github.io/
+- GitHub: https://github.com/
+
+---
+
+<div align="center">
+
+**Building. Learning. Shipping.**
+
+Created by Sk Md Sohaib
+
+</div>
