@@ -29,7 +29,11 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,nodejs,firebase,vercel,git,github,figma&theme=dark&perline=6" />
+<img src="https://img.shields.io/badge/✨_Vibe_Coding-AI_Assisted-7AA2F7?style=for-the-badge&labelColor=1a1b27" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=html,c,py,vercel,firebase,supabase,git,github&theme=dark&perline=8" />
 
 </div>
 
