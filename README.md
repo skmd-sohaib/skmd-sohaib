@@ -25,12 +25,19 @@
 
 `Product Development` `Web Development` `AI-Assisted Development` `Prototyping` `UI/UX`
 
-### 📊 GitHub Statistics
+### 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="48%"/>
-<img src="./profile/top-langs.svg" width="48%"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,nodejs,firebase,vercel,git,github,figma&theme=dark&perline=6" />
+
+</div>
+
+### 🔭 Currently
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=7AA2F7&center=true&vCenter=true&width=520&lines=%F0%9F%9A%80+Shipping+CodeOrbit+%E2%80%94+code+on+mobile;%F0%9F%94%8E+Growing+API+Finder;%F0%9F%8E%AC+Planning+a+mobile+video+editor;%F0%9F%93%9A+Studying+BCA+%26+learning+every+day" />
 
 </div>
 
