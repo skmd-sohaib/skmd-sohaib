@@ -21,7 +21,7 @@
 <div align="center">
 
 <!-- Meet Pixel, the pet from the portfolio -->
-<img src="pixel-pet.svg" alt="Pixel, my pixel robot pet, walking and saying hello" width="100%"/>
+<img src="hero-banner.gif" alt="Pixel, my pixel robot pet, walking and saying hello" width="100%"/>
 
 <sub>👆 That's <b>Pixel</b>, my pet. Say hi to him on my <a href="https://skmdsohaib.vercel.app/">portfolio</a>: click him, drag him, or shake him. 😉</sub>
 
